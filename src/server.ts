@@ -1,3 +1,4 @@
+import { TuskDrift } from "./tuskDriftInit";
 import express, { Request, Response } from "express";
 import axios from "axios";
 
@@ -162,6 +163,8 @@ const main = async () => {
       "  POST /api/create-post     - Creates a post with JSONPlaceholder"
     );
     console.log("  GET /health               - Health check endpoint");
+    
+    TuskDrift.markAppAsReady();
   });
 };
 
